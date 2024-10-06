@@ -1,1 +1,2 @@
 ## Phase exploratoire
+[Problématique et questionnement](https://github.com/lmaiahm/Sculpteurs-du-XXe-siecle/wiki/Probl%C3%A9matique-et-questionnement)
