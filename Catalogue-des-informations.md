@@ -1,5 +1,5 @@
-# Objets (avec leurs propriétés)
-## Personne
+## Objets (avec leurs propriétés)
+### Personne
 * nom
 * date de naissance
 * date de décès
@@ -7,8 +7,8 @@
 * formation
 * activité (sculpteur, photographe, peintre, graveur, performeur, ...)
 * distinction
-## Oeuvre
+### Oeuvre
 * matériau
 * mouvement artistique
 * thème
-## Origine familiale
+### Origine familiale
