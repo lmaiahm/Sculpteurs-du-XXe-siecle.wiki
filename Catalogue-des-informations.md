@@ -1,1 +1,1 @@
-À faire
+Objets (avec leurs propriétés)
