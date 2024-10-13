@@ -1,5 +1,5 @@
 # Objets (avec leurs propriétés)
-# # Personne
+## Personne
 * nom
 * date de naissance
 * date de décès
