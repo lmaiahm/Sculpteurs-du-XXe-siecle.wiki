@@ -7,3 +7,8 @@
 * formation
 * activité (sculpteur, photographe, peintre, graveur, performeur, ...)
 * distinction
+## Oeuvre
+* matériau
+* mouvement artistique
+* thème
+## Origine familiale
