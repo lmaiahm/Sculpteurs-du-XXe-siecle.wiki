@@ -3,7 +3,7 @@
 * nom
 * date de naissance
 * date de décès
-* nationalité(s)
+* nationalité
 * formation
-* activité(s) (sculpteur, photographe, peintre, graveur, performeur, ...)
-* distinction(s)
+* activité (sculpteur, photographe, peintre, graveur, performeur, ...)
+* distinction
