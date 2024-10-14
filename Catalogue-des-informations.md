@@ -4,6 +4,7 @@
 * pseudonyme
 * genre
 * date de naissance
+* lieu de naissance
 * date de décès
 * nationalité
 * formation
