@@ -22,3 +22,8 @@
 * métier du père
 * fratrie
 ## Relations entre objets
+* personne est née dans lieu
+* personne a suivi la formation
+* personne pratique l'activité
+* personne utilise le matériau
+
