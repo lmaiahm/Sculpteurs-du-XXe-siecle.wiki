@@ -21,3 +21,4 @@
 * métier de la mère
 * métier du père
 * fratrie
+## Relations entre objets
