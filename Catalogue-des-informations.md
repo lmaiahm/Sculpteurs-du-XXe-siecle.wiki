@@ -2,6 +2,7 @@
 ### Personne
 * nom
 * pseudonyme
+* genre
 * date de naissance
 * date de décès
 * nationalité
