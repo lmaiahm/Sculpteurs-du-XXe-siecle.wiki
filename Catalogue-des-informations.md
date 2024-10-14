@@ -18,3 +18,4 @@
 * nom du père
 * métier de la mère
 * métier du père
+* fratrie
