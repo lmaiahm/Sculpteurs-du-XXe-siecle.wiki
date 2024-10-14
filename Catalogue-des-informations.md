@@ -1,6 +1,7 @@
 ## Objets (avec leurs propriétés)
 ### Personne
 * nom
+* pseudonyme
 * date de naissance
 * date de décès
 * nationalité
