@@ -8,7 +8,7 @@
 * date de décès
 * nationalité
 * formation
-* activité (sculpteur, photographe, peintre, graveur, performeur, ...)
+* occupation (sculpteur, photographe, peintre, graveur, performeur, ...)
 * distinction
 ### Oeuvre
 * matériau
@@ -22,8 +22,11 @@
 * fratrie
 ## Relations entre objets
 * personne est née dans lieu
+* personne a le pseudonyme
 * personne a suivi la formation
-* personne pratique l'activité
+* personne pratique l'occupation
 * personne utilise le matériau
 * oeuvre a le thème
+* personne fait partie du mouvement
+* famille ?
 
