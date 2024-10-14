@@ -15,7 +15,6 @@
 * mouvement artistique
 * thème
 ### Origine familiale
-* lieu de naissance (du peintre)
 * nom de la mère
 * nom du père
 * métier de la mère
@@ -26,4 +25,5 @@
 * personne a suivi la formation
 * personne pratique l'activité
 * personne utilise le matériau
+* oeuvre a le thème
 
