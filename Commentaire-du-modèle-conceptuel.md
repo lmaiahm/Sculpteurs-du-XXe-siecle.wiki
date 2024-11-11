@@ -4,7 +4,7 @@ Dans le cas de cette recherche, ce sont les sculpteurs du XXe siècle.
 nom ; genre ; date de décès.
 ## Appellation
 Tous les types de pseudonymes des sculpteurs.
-## Naissance
+## Birth
 Date de naissance.
 ## Geographical place
 Lieu où est née la personne. Lieu également de la formation de la personne.
