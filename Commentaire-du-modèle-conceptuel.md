@@ -1,5 +1,7 @@
 ## Person
 Dans le cas de cette recherche, ce sont les sculpteurs du XXe siècle.
+### Propriétés
+nom ; genre ; date de décès.
 ## Occupation
 Un métier, dans ce cas-ci, dans le domaine artistique (sculpteur, peintre, photographe, ...).
 ### Pursuit
@@ -11,4 +13,4 @@ Le milieu social dans lequel est née la personne (classe bourgeoise, classe ouv
 ## Artwork
 L'œuvre générale du sculpteur. 
 ### Propriétés
-Type de l'œuvre (sculpture) ; matériaux (bronze, pierre, plâtre, ...) ; mouvement artistique (expressionnisme, modernisme, surréalisme, ...)
+Type de l'œuvre (sculpture) ; matériaux (bronze, pierre, plâtre, ...) ; mouvement artistique (expressionnisme, modernisme, surréalisme, ...).
