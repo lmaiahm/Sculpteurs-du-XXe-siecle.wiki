@@ -1,4 +1,5 @@
 ## Problématique
+Dans le cadre d'une recherche prosopographique, nous allons rassembler les caractéristiques des sculpteurs du XXe siècle, afin d’analyser le lien entre le milieu social et académique des sculpteurs et leur appartenance à un certain mouvement artistique, ainsi que le nombre de distinctions reçues. De plus, nous allons mettre en évidence les différences ou similarités entre genres. 
 ## Questions de recherche
 * Quelle est l’origine géographique des sculpteurs du XXe siècle ?
 * Quel est leur milieu social d'origine ?
