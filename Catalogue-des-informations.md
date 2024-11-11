@@ -27,3 +27,9 @@
 * nom
 * définition
 * sources
+## Relations entre objets
+* Personne a appellation 
+* Personne produit œuvre
+* Personne a occupation
+* Personne est née dans lieu
+* ...
