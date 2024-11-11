@@ -1,15 +1,29 @@
 ## Objets (avec leurs propriétés)
 ### Personne
 * nom
-* pseudonyme
 * genre
 * date de naissance
 * lieu de naissance
 * date de décès
-* formation
-* occupation
-* distinction
+### Appellation 
+* nom
+* type de nom
+* sources
+### Formation
+* nom
+* date de début
+* date de fin
+### Occupation
+* nom
+* définition
+* date de début
+* date de fin
+* sources
 ### Oeuvre
+* type
 * matériau
 * mouvement artistique
-
+### Classe sociale
+* nom
+* définition
+* sources
