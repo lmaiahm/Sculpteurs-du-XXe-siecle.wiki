@@ -1,7 +1,9 @@
-* Peut-on expliquer l’appartenance des sculpteurs à un certain mouvement artistique / groupe d’artistes par leur appartenance à une catégorie sociale spécifique ?
-
-* Existe-t-il un lien entre le niveau de formation des sculpteurs et le nombre de prix et distinctions reçus ?
-
-* Quel est le lien entre le statut social et le sujet artistique principal des sculpteurs ?
-
-* Existe-t-il une différence dans l’utilisation des techniques / matériaux selon le genre des sculpteurs ? 
+## Questions de recherche
+* Quelle est l’origine géographique des sculpteurs du XXe siècle ?
+* Quel est leur milieu social d'origine ?
+* Quels types de formations ont suivi les sculpteurs ?
+* Quelle est la proportion de femmes parmi les sculpteurs du XXe siècle ?
+* Quelles sont leurs autres occupations artistiques ?
+* À quels mouvements ou styles artistiques appartiennent-ils ?
+* Quels sont les matériaux utilisés ? 
+* Combien de prix et de distinctions ont-ils reçus ? 
