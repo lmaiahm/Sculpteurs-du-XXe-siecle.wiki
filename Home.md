@@ -5,3 +5,4 @@
 * [Listes des sculpteurs](https://github.com/lmaiahm/Sculpteurs-du-XXe-siecle/wiki/Listes-des-sculpteurs)
 * [Catalogue des informations](https://github.com/lmaiahm/Sculpteurs-du-XXe-siecle/wiki/Catalogue-des-informations)
 ### Création de la base de données
+* [Commentaire du modèle conceptuel](https://github.com/lmaiahm/Sculpteurs-du-XXe-siecle/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
