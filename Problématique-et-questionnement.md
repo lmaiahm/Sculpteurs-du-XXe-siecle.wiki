@@ -1,3 +1,4 @@
+## Problématique
 ## Questions de recherche
 * Quelle est l’origine géographique des sculpteurs du XXe siècle ?
 * Quel est leur milieu social d'origine ?
