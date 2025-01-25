@@ -1,3 +1,12 @@
+Sculpture : 
+
+* https://fr.wikipedia.org/wiki/Sculpture 
+* https://en.wikipedia.org/wiki/Sculpture
+
+Sculpteur : 
+
+* https://fr.wikipedia.org/wiki/Sculpteur 
+
 Listes des sculpteurs :
 
 * https://fr.wikipedia.org/wiki/Liste_de_sculpteurs
