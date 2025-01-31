@@ -1,35 +1,39 @@
-## Objets (avec leurs propriétés)
+## Classes d'objets (avec leurs propriétés)
 ### Personne
 * nom
 * genre
+* appellation
 * date de naissance
-* lieu de naissance
 * date de décès
-### Appellation 
+* lieu de naissance
+* formation
+* occupation
+* distinction
+
+### Institution
 * nom
-* type de nom
-* sources
-### Formation
-* nom
-* date de début
-* date de fin
-### Occupation
-* nom
-* définition
-* date de début
-* date de fin
-* sources
-### Oeuvre
 * type
-* matériau
-* mouvement artistique
-### Classe sociale
+
+### Lieu
 * nom
-* définition
-* sources
+* type
+* longitude
+* latitude
+
+### Oeuvre
+* nom
+* type
+* mouvement artistique
+
+
 ## Relations entre objets
-* Personne a appellation 
-* Personne produit œuvre
-* Personne a occupation
-* Personne est née dans lieu
-* ...
+* personne est née dans lieu
+* personne a appellation
+* personne a fait formation
+* personne est membre de institution
+* personne a occupation
+* personne a réalisé œuvre
+* œuvre appartient à mouvement artistique
+* personne fait partie de mouvement artistique
+* personne a reçu distinction
+
