@@ -9,8 +9,10 @@
 * formation
 * occupation
 * distinction
+* occupation du père
+* occupation de la mère
 
-### Institution
+### Organisation
 * nom
 * type
 
