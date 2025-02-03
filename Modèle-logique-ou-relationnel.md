@@ -1,4 +1,4 @@
-person(pk_person, name, gender, death_date, fk_birth, father_name_fk, mother_name_fk, father_occupation_fk, mother_occupation_fk, notes)
+person(pk_person, name, gender, death_date, fk_birth, fk_father_name, fk_mother_name, fk_father_occupation, fk_mother_occupation, notes)
 
 birth(pk_birth, date, fk_geographical_place, sources)
 
