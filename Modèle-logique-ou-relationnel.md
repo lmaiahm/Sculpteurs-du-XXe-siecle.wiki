@@ -16,7 +16,7 @@ occupation(pk_occupation, name, definition, notes)
 
 organisation(pk_organisation, name, definition, notes)
 
-artwork(pk_artwork, name, type, fk_art_movement, notes)
+artwork(pk_artwork, name, date, type, fk_art_movement, notes)
 
 art_movement(pk_art_movement, name, definition, fk_person, notes)
 
