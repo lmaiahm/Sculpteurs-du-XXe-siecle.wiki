@@ -32,7 +32,7 @@
 * personne est née dans lieu
 * personne a appellation
 * personne a fait formation
-* personne est membre de institution
+* personne est membre de organisation
 * personne a occupation
 * personne a réalisé œuvre
 * œuvre appartient à mouvement artistique
