@@ -1,1 +1,1 @@
-.
+# Requêtes SPARQL
