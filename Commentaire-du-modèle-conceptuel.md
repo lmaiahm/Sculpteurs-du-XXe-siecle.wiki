@@ -46,9 +46,9 @@ nom ; type ; date du prix
 ### Pursuit
 Avoir une occupation durant une certaine période. Classe temporalité.
 ## Relations
-Person est au centre. Person a une date et un lieu de naissance (Birth). 
-Person peut recevoir aucun ou plusieurs Award (1 -> 0..n). 
-Person peut créer plusieurs Artwork ( 1 -> n).
-Un ou plusieurs Artwork peuvent appartenir à un ou plusieurs Art Movement (n -> n). Liaison grâce à une table Artwork_ArtMovement.
-Une Person peut poursuivre plusieurs activités (Pursuit).
-Une Person a un père et une mère.
+* Person est au centre. Person a une date et un lieu de naissance (Birth). 
+* Person peut recevoir aucun ou plusieurs Award (1 -> 0..n). 
+* Person peut créer plusieurs Artwork ( 1 -> n).
+* Un ou plusieurs Artwork peuvent appartenir à un ou plusieurs Art Movement (n -> n). Liaison grâce à une table Artwork_ArtMovement.
+* Une Person peut poursuivre plusieurs activités (Pursuit).
+* Une Person a un père et une mère.
