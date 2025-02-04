@@ -36,6 +36,5 @@
 * personne a occupation
 * personne a réalisé œuvre
 * œuvre appartient à mouvement artistique
-* personne fait partie de mouvement artistique
 * personne a reçu distinction
 
