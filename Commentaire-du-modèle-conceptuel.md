@@ -19,8 +19,8 @@ nom ; définition ; longitude ; latitude.
 ### Relation
 Relation : _Geographical place_ has type _Geographical place type_.
 ## Occupation
-Un métier dans le domaine artistique.
-Exemple : sculpteur, peintre, photographe, etc.
+Un métier.
+Exemple : sculpteur, ouvrier, marchand, etc.
 ### Propriétés
 nom ; définition.
 ## Organisation
@@ -32,11 +32,11 @@ Tous les types de formation artistique (autodidacte, académie, école d'art, ..
 ### Propriétés
 nom ; type.
 ## Artwork
-L'œuvre artistique du sculpteur. 
+Une œuvre artistique précise du sculpteur. 
 ### Propriétés
 nom ; type.
 ## Art movement
-Le mouvement artistique auquel appartient le sculpteur.
+Le mouvement artistique auquel appartient l'oeuvre.
 ### Propriétés
 nom ; définition.
 ## Award
@@ -45,3 +45,10 @@ Prix ou distinction reçu.
 nom ; type ; date du prix
 ### Pursuit
 Avoir une occupation durant une certaine période. Classe temporalité.
+## Relations
+Person est au centre. Person a une date et un lieu de naissance (Birth). 
+Person peut recevoir aucun ou plusieurs Award (1 -> 0..n). 
+Person peut créer plusieurs Artwork ( 1 -> n).
+Un ou plusieurs Artwork peuvent appartenir à un ou plusieurs Art Movement (n -> n). Liaison grâce à une table Artwork_ArtMovement.
+Une Person peut poursuivre plusieurs activités (Pursuit).
+Une Person a un père et une mère.
