@@ -51,4 +51,5 @@ Avoir une occupation durant une certaine période. Classe temporalité.
 * Person peut créer plusieurs Artwork ( 1 -> n).
 * Un ou plusieurs Artwork peuvent appartenir à un ou plusieurs Art Movement (n -> n). Liaison grâce à une table Artwork_ArtMovement.
 * Une Person peut poursuivre plusieurs activités (Pursuit).
-* Une Person a un père et une mère.
+* Une Person (1) a un père et une mère. Un père ou une mère peut avoir plusieurs enfants (n)
+
