@@ -10,3 +10,4 @@
 ### Récupération et analyse de données existantes
 * [Requêtes SQL sur le projet personnel et vues SQL](https://github.com/lmaiahm/Sculpteurs-du-XXe-siecle/wiki/Requ%C3%AAtes-SQL-et-vues-SQL)
 * [Explorer DBpedia](https://github.com/lmaiahm/Sculpteurs-du-XXe-siecle/wiki/Explorer-DBpedia)
+### Semestre de printemps 2025
