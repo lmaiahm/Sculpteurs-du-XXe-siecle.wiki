@@ -1,8 +1,7 @@
-### Listes DBpedia
+## Listes DBpedia
 * https://dbpedia.org/page/List_of_sculptors
-# Requêtes SPARQL
-Liste de sculpteurs dans DBPedia https://dbpedia.org/page/List_of_sculptors
-## Requête : Liste totale des sculpteurs dans List_of_sculptors
+## Requêtes SPARQL
+### Requête : Liste totale des sculpteurs dans List_of_sculptors
 Cette requête SPARQL nous permet d'avoir le nombre total de sculpteurs listés dans List_of_sculptors de DBPedia. 
 Le résultat de la requête est le nombre de personnes sur la liste de sculpteurs de DBPedia.  
 = 1491
