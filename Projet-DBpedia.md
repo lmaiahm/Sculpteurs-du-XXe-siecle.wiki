@@ -3,8 +3,7 @@
 ## Requêtes SPARQL
 ### Requête : Liste totale des sculpteurs dans List_of_sculptors
 Cette requête SPARQL nous permet d'avoir le nombre total de sculpteurs listés dans List_of_sculptors de DBPedia. 
-Le résultat de la requête est le nombre de personnes sur la liste de sculpteurs de DBPedia.  
-= 1491
+Le résultat de la requête est le nombre de personnes sur la liste de sculpteurs de DBPedia. = 1491
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -15,8 +14,7 @@ dbr:List_of_sculptors ?p ?o1.
   }
 ```
 ### Requête : Liste de sculpteurs nés entre 1901 et 2000 dans List_of_sculptors
-Cette requête SPARQL nous permet d'avoir le nombre total de sculpteurs nés entre 1901 et 2000 listés dans List_of_sculptors de DBPedia.
-= 512
+Cette requête SPARQL nous permet d'avoir le nombre total de sculpteurs nés entre 1901 et 2000 listés dans List_of_sculptors de DBPedia. = 512
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
